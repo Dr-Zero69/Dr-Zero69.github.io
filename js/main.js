@@ -147,18 +147,13 @@
     }).join("") + "</div>";
   }
 
-  /* GitHub stats cards follow the active theme */
+  /* Telemetry SVGs are generated in the profile repo (assets/telemetry.py,
+     refreshed daily by a GitHub Action) and follow the active theme. */
   function renderTelemetry() {
     var box = el("tele"); if (!box) return;
-    var dark = effective() === "dark";
-    var u = encodeURIComponent(m.github);
-    var title = dark ? "6FCFB5" : "1F6F5F", text = dark ? "E6E6E6" : "2B2B2B";
-    var stats = "https://github-readme-stats.vercel.app/api?username=" + u + "&show_icons=true&hide_border=true&bg_color=00000000&title_color=" + title + "&icon_color=" + title + "&text_color=" + text;
-    var langs = "https://github-readme-stats.vercel.app/api/top-langs/?username=" + u + "&layout=compact&hide_border=true&bg_color=00000000&title_color=" + title + "&text_color=" + text;
-    var graph = "https://github-readme-activity-graph.vercel.app/graph?username=" + u + "&bg_color=00000000&color=" + text + "&line=" + title + "&point=" + title + "&area=true&area_color=" + title + "&hide_border=true";
-    box.innerHTML = '<img src="' + stats + '" alt="GitHub statistics" loading="lazy"/>' +
-      '<img src="' + langs + '" alt="Repository languages" loading="lazy"/>' +
-      '<img class="wide" src="' + graph + '" alt="Contribution activity" loading="lazy"/>';
+    var base = "https://raw.githubusercontent.com/" + m.github + "/" + m.github + "/main/assets/";
+    var src = base + (effective() === "dark" ? "dark/" : "") + "telemetry.svg";
+    box.innerHTML = '<img class="wide" src="' + src + '" alt="GitHub telemetry: statistics, languages, contribution activity" loading="lazy"/>';
   }
   renderTelemetry();
   el("theme-label").textContent = theme().toUpperCase();
