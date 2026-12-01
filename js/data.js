@@ -36,7 +36,7 @@ window.SITE = {
     ],
     facts: [
       { k: "FOCUS", v: "Exposure science · Mixture epidemiology · Spatial ML · Agentic AI · LLMs · RAG" },
-      { k: "DATA", v: "Soil metals · Serum PFAS · Urinary biomonitoring · CDC PLACES · Census & TIGER" },
+      { k: "DATA", v: "Soil metals · Serum PFAS · Urinary biomonitoring · CDC 500 Cities · Census & TIGER" },
       { k: "STATUS", v: "Prelims submitted · three papers published, November 2026 · open to collaboration", accent: true },
       { k: "RESUME", v: "Anurodh_Jha_resume.pdf · PDF, updated November 2026", href: "Anurodh_Jha_resume.pdf" }
     ]
@@ -55,10 +55,10 @@ window.SITE = {
     { years: "Aug 2024 — present", role: "Research Assistant, PhD", place: "Environmental Health & Disease Lab · North Carolina A&T State University · Greensboro, NC",
       bullets: [
         "Published three first-author, peer-reviewed papers in 2026 (Environments, Toxics, IJERPH) on residential soil metals, PFAS mixtures and small-area stroke prevalence; now building an NHANES-based reference set (2011–2018) to score how language models interpret urinary biomonitoring panels.",
-        "Built and benchmarked 10 multi-output machine learning models to predict 5 soil metals at 475 residential sites from 27 predictors; a 30-run spatially blocked validation framework showed random splits overstated lead accuracy by more than 0.55 R² and exposed a 1.8× overprediction in a second city.",
+        "Built and benchmarked 10 multi-output machine learning models (Extra Trees, Random Forest, neural-network ensembles) to predict 5 soil metals at 475 residential sites from 27 predictors; a 30-realization validation framework (10 random, 20 spatially blocked partitions) showed random splits overstated lead accuracy (R² 0.59 vs 0.02; AUC 0.87 vs 0.56 at the EPA 100 mg/kg screening level) and exposed a 1.8× lead overprediction when the model was transferred to a second city.",
         "Audited and rebuilt the end-to-end geospatial pipeline (ArcGIS Pro, Python): census-tract matching reassigned 102 of 475 samples, missing predictors were reconstructed from public records, and seed handling was fixed so every result reproduces.",
-        "Modeled city-wide stroke prevalence from CDC PLACES tract outcomes and 475 georeferenced sites; nested leave-one-tract-out validation selected Ridge regression and showed a naive point-level split inflated R² from 0.36 to 0.69.",
-        "Led a Bayesian mixture analysis of 2,142 US adults (NHANES 2021–2023): 78 parallel MCMC chains on a computing cluster with BKMR, convergence confirmed, cross-checked against survey-weighted regression, quantile g-computation and WQS over 100 repeated holdouts."
+        "Modeled city-wide stroke prevalence by linking CDC 500 Cities tract-level outcomes to soil, built-environment and census predictors from 475 georeferenced sites across 36 tracts; nested leave-one-tract-out comparison of 7 regression models and a matched 11-algorithm benchmark selected tuned Extra Trees (pooled R² = 0.574) and showed that a point-level split reporting R² = 0.750 fell to −0.244 once each tract's locations were held out together.",
+        "Led a mixture analysis of serum PFAS and butyrylcholinesterase in 2,142 US adults (NHANES 2021–2023): survey-weighted quantile g-computation and single-PFAS regression as primary analyses, with exploratory WQS over 100 repeated holdouts and BKMR run as 78 parallel MCMC chains on a computing cluster (195,000 posterior draws per model) with R-hat and effective-sample-size diagnostics reported in full."
       ] },
     { years: "Jun — Aug 2026", role: "Data Science Intern", place: "LexisNexis · Raleigh, NC",
       bullets: [
@@ -92,13 +92,13 @@ window.SITE = {
       full: "Exploratory Geospatial Machine-Learning Prediction of Model-Based Small-Area Stroke Prevalence Using Soil, Demographic, and Built-Environment Predictors",
       authors: "Jha A, Obeng-Gyasi E", journal: "International Journal of Environmental Research and Public Health", cite: "2026, 23(12), 1442", doi: "10.3390/ijerph23121442",
       q: "Can household soil metals, soil properties, housing, roads and demographics predict modeled stroke prevalence by census tract?",
-      how: "Tree ensembles and Ridge under nested leave-one-tract-out and spatially blocked validation; SHAP; honest about 36 tracts.",
+      how: "Extra Trees, Random Forest, XGBoost and Ridge under nested leave-one-tract-out validation; point-level R² of 0.750 fell to −0.244 once tracts were held out together; honest about 36 tracts.",
       tags: "PYTHON · SCIKIT-LEARN · SHAP · ARCGIS PRO · KRIGING · MORAN'S I", status: "PUBLISHED" },
     { n: "02", title: "PFAS mixtures × butyrylcholinesterase",
       full: "Per- and Polyfluoroalkyl Substances and Circulating Butyrylcholinesterase in U.S. Adults: A Cross-Sectional Mixture Analysis of NHANES 2021–2023",
       authors: "Jha A, Obeng-Gyasi E", journal: "Toxics", cite: "2026, 14(12), 1031", doi: "10.3390/toxics14121031",
       q: "Serum PFAS and circulating BChE in U.S. adults, using the NHANES 2021–2023 cycle that measured the enzyme for the first time.",
-      how: "Survey-weighted quantile g-computation and single-PFAS models; WQS and BKMR sensitivity analyses.",
+      how: "Survey-weighted quantile g-computation and single-PFAS models as primary analyses; WQS and BKMR as exploratory checks.",
       tags: "R · SURVEY · QGCOMP · GWQS · BKMR", status: "PUBLISHED" },
     { n: "03", title: "Element-specific predictability of residential soil metals",
       full: "Covariate-Based Prediction of Residential Soil Metals Does Not Survive Spatially Blocked Validation: A Multi-Output Machine Learning Proof-of-Concept in a Medium-Sized U.S. City",
