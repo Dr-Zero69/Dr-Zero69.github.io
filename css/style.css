@@ -170,6 +170,9 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 0; }
 .entry .meta .status { color: var(--muted); }
 .entry .meta a { color: var(--accent); border-bottom: 1px solid transparent; }
 .entry .meta a:hover { border-bottom-color: var(--accent); }
+.entry .ref { font-size: 12px; color: var(--muted); margin-top: 10px; max-width: 90ch; }
+.entry .ref em { color: var(--bone); font-style: normal; }
+.entry .ref a { color: var(--accent); }
 
 /* stack */
 .stack { display: grid; grid-template-columns: 118px 1fr; column-gap: 16px; row-gap: 12px; position: relative; }

@@ -22,6 +22,7 @@ window.SITE = {
       { label: "NC A&T", href: "https://www.ncat.edu/" },
       { label: "NHANES", href: "https://www.cdc.gov/nchs/nhanes/" },
       { label: "CDC", href: "https://www.cdc.gov/" },
+      { label: "RESEARCHGATE", href: "https://www.researchgate.net/profile/Anurodh-Jha-2" },
       { label: "EMAIL", href: "mailto:", todo: true }
     ]
   },
@@ -34,7 +35,7 @@ window.SITE = {
     facts: [
       { k: "FOCUS", v: "Exposure science · Mixture epidemiology · Spatial ML · Agentic AI · LLMs · RAG" },
       { k: "DATA", v: "Soil metals · Serum PFAS · Urinary biomonitoring · CDC PLACES · Census & TIGER" },
-      { k: "STATUS", v: "Prelims submitted · one paper accepted, two under review · open to collaboration", accent: true }
+      { k: "STATUS", v: "Prelims submitted · three papers published, November 2026 · open to collaboration", accent: true }
     ]
   },
 
@@ -64,21 +65,27 @@ window.SITE = {
 
   publications: [
     { n: "01", title: "Soil metals → small-area stroke prevalence",
+      full: "Exploratory Geospatial Machine-Learning Prediction of Model-Based Small-Area Stroke Prevalence Using Soil, Demographic, and Built-Environment Predictors",
+      authors: "Jha A, Obeng-Gyasi E", journal: "International Journal of Environmental Research and Public Health", cite: "2026, 23(12), 1442", doi: "10.3390/ijerph23121442",
       q: "Can household soil metals, soil properties, housing, roads and demographics predict modeled stroke prevalence by census tract?",
       how: "Tree ensembles and Ridge under nested leave-one-tract-out and spatially blocked validation; SHAP; honest about 36 tracts.",
-      tags: "PYTHON · SCIKIT-LEARN · SHAP · ARCGIS PRO · KRIGING · MORAN'S I", venue: "IJERPH", status: "REVISED AFTER REVIEW" },
+      tags: "PYTHON · SCIKIT-LEARN · SHAP · ARCGIS PRO · KRIGING · MORAN'S I", status: "PUBLISHED" },
     { n: "02", title: "PFAS mixtures × butyrylcholinesterase",
+      full: "Per- and Polyfluoroalkyl Substances and Circulating Butyrylcholinesterase in U.S. Adults: A Cross-Sectional Mixture Analysis of NHANES 2021–2023",
+      authors: "Jha A, Obeng-Gyasi E", journal: "Toxics", cite: "2026, 14(12), 1031", doi: "10.3390/toxics14121031",
       q: "Serum PFAS and circulating BChE in U.S. adults, using the NHANES 2021–2023 cycle that measured the enzyme for the first time.",
       how: "Survey-weighted quantile g-computation and single-PFAS models; WQS and BKMR sensitivity analyses.",
-      tags: "R · SURVEY · QGCOMP · GWQS · BKMR", venue: "TOXICS", status: "ACCEPTED NOVEMBER 2026" },
+      tags: "R · SURVEY · QGCOMP · GWQS · BKMR", status: "PUBLISHED" },
     { n: "03", title: "Element-specific predictability of residential soil metals",
+      full: "Covariate-Based Prediction of Residential Soil Metals Does Not Survive Spatially Blocked Validation: A Multi-Output Machine Learning Proof-of-Concept in a Medium-Sized U.S. City",
+      authors: "Jha A, Obeng-Gyasi E", journal: "Environments", cite: "2026, 13(12), 650", doi: "10.3390/environments13120650",
       q: "Multi-output machine learning for Pb, Cd, Zn, Se and Cu from covariates alone, tested with spatial blocking and an external city.",
       how: "Shows which elements carry covariate signal and which do not, and why random CV overstates all of them.",
-      tags: "PYTHON · RANDOM FOREST · SPATIAL CV · GEOPANDAS", venue: "ENVIRONMENTS", status: "REVISED AFTER REVIEW" },
+      tags: "PYTHON · RANDOM FOREST · SPATIAL CV · GEOPANDAS", status: "PUBLISHED" },
     { n: "04", title: "Language models × urinary biomonitoring",
       q: "An NHANES-based reference set so that LLMs interpreting urinary biomonitoring results can be scored against truth.",
       how: "Phase 0 complete: analyte and cycle selection, detection audit, joint cohort. Phase 1: weighted percentiles.",
-      tags: "NHANES 2011–2018 · PYTHON · DESIGN-BASED ESTIMATION · LLM EVALUATION", venue: "", status: "IN PROGRESS" }
+      tags: "NHANES 2011–2018 · PYTHON · DESIGN-BASED ESTIMATION · LLM EVALUATION", status: "IN PROGRESS" }
   ],
 
   projects: [
@@ -111,7 +118,7 @@ window.SITE = {
     { year: "2022", text: "Joined GitHub. First notebooks." },
     { year: "2024", text: "Firebrand trajectory predictor · Azure AI Vision labs · first spatial models." },
     { year: "2025", text: "Battery heater-signal modelling · Valorant win-rate prediction · soil metal analyses begin." },
-    { year: "2026", text: "Three manuscripts submitted and revised · Toxics paper accepted · prelims · LLM Phase 0.", now: true },
+    { year: "2026", text: "Three papers published: Toxics, IJERPH, Environments · prelims · LLM Phase 0.", now: true },
     { year: "2027", text: "Phase 1 reference percentiles · full dissertation draft · defense · graduation (May)." }
   ],
 

@@ -116,10 +116,14 @@
   }
   function renderPublications() {
     return S.publications.map(function (p) {
-      var venue = p.venue ? '<span class="venue">' + esc(p.venue) + "</span>" : "";
+      var ref = "";
+      if (p.journal) {
+        ref = '<p class="ref">' + esc(p.authors) + ". " + esc(p.full) + ". <em>" + esc(p.journal) + "</em> " + esc(p.cite) +
+          (p.doi ? '. <a href="https://doi.org/' + esc(p.doi) + '" target="_blank" rel="noopener">doi:' + esc(p.doi) + "</a>" : "") + "</p>";
+      }
       return '<article class="entry reveal' + todo(p) + '"><div class="t"><span class="n">' + esc(p.n) + " /</span>" + esc(p.title.toUpperCase()) + "</div>" +
-        '<p class="l1">' + esc(p.q) + '</p><p class="l2">' + esc(p.how) + "</p>" +
-        '<div class="meta"><span>' + esc(p.tags) + "</span>" + venue + '<span class="status">' + esc(p.status) + "</span></div></article>";
+        '<p class="l1">' + esc(p.q) + '</p><p class="l2">' + esc(p.how) + "</p>" + ref +
+        '<div class="meta"><span>' + esc(p.tags) + '</span><span class="status">' + esc(p.status) + "</span></div></article>";
     }).join("");
   }
   function renderProjects() {
