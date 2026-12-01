@@ -7,7 +7,7 @@ window.SITE = {
     index: "PROFILE — INDEX Nº 001",
     place: "GREENSBORO, NC — 36.07° N & 79.79° W",
     tagline: "Environmental Epidemiology · Machine Learning · Geospatial Analysis",
-    affiliation: "PhD Candidate, Applied Science & Technology · North Carolina A&T State University",
+    affiliation: "PhD Candidate, Data Science · North Carolina A&T State University",
     rotating: [
       "Predicting residential soil metals, and reporting honestly when they will not be predicted.",
       "PFAS mixtures and a liver enzyme that NHANES had never measured before 2021.",
@@ -23,7 +23,7 @@ window.SITE = {
       { label: "NHANES", href: "https://www.cdc.gov/nchs/nhanes/" },
       { label: "CDC", href: "https://www.cdc.gov/" },
       { label: "RESEARCHGATE", href: "https://www.researchgate.net/profile/Anurodh-Jha-2" },
-      { label: "EMAIL", href: "mailto:", todo: true }
+      { label: "EMAIL", href: "mailto:anurodhjha01@gmail.com" }
     ]
   },
 
@@ -40,20 +40,41 @@ window.SITE = {
   },
 
   education: [
-    { years: "2022 — 2027 (exp.)", degree: "PhD, Applied Science & Technology", place: "North Carolina A&T State University · Greensboro, NC",
-      note: "Environmental Health & Disease Lab. Dissertation on pollutant distribution, exposure risk and health outcomes. Preliminary exams submitted 2026." },
-    { years: "[years]", degree: "[Master's degree · field]", place: "[Institution · city]", note: "[one line on thesis or focus]", todo: true },
-    { years: "[years]", degree: "[Bachelor's degree · field]", place: "[Institution · city]", note: "[one line]", todo: true }
+    { years: "2024 — 2027 (exp.)", degree: "PhD, Data Science", place: "North Carolina A&T State University · Greensboro, NC",
+      note: "Environmental Health & Disease Lab. Dissertation on pollutant distribution, exposure risk and health outcomes. Preliminary exams submitted 2026. Expected May 2027." },
+    { years: "2022 — 2024", degree: "MS, Technology Management", place: "North Carolina A&T State University · Greensboro, NC",
+      note: "Research assistant on firebrand detection and trajectory prediction (OpenCV, Kalman filtering). Completed May 2024." },
+    { years: "— 2019", degree: "Bachelor's, Fire Engineering", place: "National Fire Service College · Nagpur, India",
+      note: "Completed May 2019." }
   ],
 
   experience: [
-    { years: "2022 — present", role: "Graduate Research Assistant", place: "Environmental Health & Disease Lab · North Carolina A&T State University",
+    { years: "Aug 2024 — present", role: "Research Assistant, PhD", place: "Environmental Health & Disease Lab · North Carolina A&T State University · Greensboro, NC",
       bullets: [
-        "Residential soil-metal campaigns (XRF), spatial modelling and small-area health outcome analyses.",
-        "NHANES survey-weighted mixture epidemiology (quantile g-computation, WQS, BKMR).",
-        "Reproducible, script-verified manuscripts with Word and Zotero automation."
+        "Published three first-author, peer-reviewed papers in 2026 (Environments, Toxics, IJERPH) on residential soil metals, PFAS mixtures and small-area stroke prevalence; now building an NHANES-based reference set (2011–2018) to score how language models interpret urinary biomonitoring panels.",
+        "Built and benchmarked 10 multi-output machine learning models to predict 5 soil metals at 475 residential sites from 27 predictors; a 30-run spatially blocked validation framework showed random splits overstated lead accuracy by more than 0.55 R² and exposed a 1.8× overprediction in a second city.",
+        "Audited and rebuilt the end-to-end geospatial pipeline (ArcGIS Pro, Python): census-tract matching reassigned 102 of 475 samples, missing predictors were reconstructed from public records, and seed handling was fixed so every result reproduces.",
+        "Modeled city-wide stroke prevalence from CDC PLACES tract outcomes and 475 georeferenced sites; nested leave-one-tract-out validation selected Ridge regression and showed a naive point-level split inflated R² from 0.36 to 0.69.",
+        "Led a Bayesian mixture analysis of 2,142 US adults (NHANES 2021–2023): 78 parallel MCMC chains on a computing cluster with BKMR, convergence confirmed, cross-checked against survey-weighted regression, quantile g-computation and WQS over 100 repeated holdouts."
       ] },
-    { years: "[years]", role: "[Role]", place: "[Organisation · city]", bullets: ["[what you did]", "[what it produced]"], todo: true }
+    { years: "Jun — Aug 2026", role: "Data Science Intern", place: "LexisNexis · Raleigh, NC",
+      bullets: [
+        "Engineered an observability workflow for an LLM-powered agentic AI system (Python, Flask BFF, Google ADK), surfacing tool calls, outputs and error status from backend agent events in the frontend.",
+        "Replaced manual terminal-log inspection with a UI that lets developers trace agent execution, diagnose tool failures and verify instruction adherence.",
+        "Worked within an 8-member data science team on the architecture behind Lexis+ AI and agent-based applications; presented the team\u2019s work to 15–20 senior developers and leaders across the US, Mexico, Canada and the UK, earning an Above Expectations rating."
+      ] },
+    { years: "Sep 2022 — May 2024", role: "Research Assistant, Master\u2019s", place: "North Carolina A&T State University · Greensboro, NC",
+      bullets: [
+        "Engineered a computer vision pipeline (OpenCV, Kalman filter) for real-time detection, tracking and trajectory prediction of firebrands, cutting trajectory error from 79% to 15.7%.",
+        "Characterised firebrand physical properties and error sources, producing standardised preprocessing steps for reproducible predictive workflows.",
+        "Presented findings at ASEE and NFPA national conferences."
+      ] },
+    { years: "Jul 2019 — Jul 2022", role: "Fire Officer, Aircraft Rescue and Firefighting", place: "Bangalore International Airport · Bangalore, India",
+      bullets: [
+        "Applied risk analysis to incident datasets to optimise training schedules and built dashboards for leadership decision-making.",
+        "Analysed incident and response-time data in Python, identified delay drivers and implemented interventions that cut response times by 10%.",
+        "Built a cost-benefit model for fire suppression system replacement, saving $20,000 annually; supervised and trained a 20-member ARFF team per shift."
+      ] }
   ],
 
   areas: [
@@ -104,14 +125,14 @@ window.SITE = {
   ],
 
   stack: [
-    { k: "LANGUAGES", v: "Python · R · SQL · PowerShell · C#" },
+    { k: "LANGUAGES", v: "Python (NumPy, pandas, scikit-learn, PyTorch, OpenCV) · R · SQL · PowerShell · C#" },
     { k: "MODELLING", v: "scikit-learn · Random Forest / Extra Trees · Ridge · SHAP · nested & spatial CV" },
     { k: "MIXTURES", v: "survey · qgcomp · gWQS · bkmr · design-based inference, domain analysis, FDR control" },
     { k: "GEOSPATIAL", v: "ArcGIS Pro · geopandas · ordinary kriging · Moran's I · spatial folds · TIGER/Line" },
     { k: "DATA", v: "NHANES · CDC PLACES / 500 Cities · Census & ACS · county GIS · XRF soil campaigns" },
     { k: "WRITING", v: "Word & Zotero automation (lxml, CSL) · reproducible, script-verified manuscripts" },
-    { k: "AI", v: "Agentic AI workflows · LLM evaluation · RAG pipelines · Claude API & Code · Azure AI" },
-    { k: "TOOLING", v: "Jupyter · Git · VS Code · PowerShell" }
+    { k: "AI", v: "Agentic AI workflows · LLM evaluation · RAG pipelines · Google ADK · agent observability · Claude API & Code · Azure AI" },
+    { k: "TOOLING", v: "Jupyter · Git · VS Code · Linux · Flask · Tableau · Excel" }
   ],
 
   timeline: [
@@ -123,10 +144,11 @@ window.SITE = {
   ],
 
   hobbies: [
-    { title: "COOKING", text: "[what you cook, a dish you are proud of]", todo: true },
-    { title: "WORKOUT", text: "[lifting, running, whatever it is]", todo: true },
+    { title: "FITNESS", text: "Endurance training and the gym. The STATUS line in the footer is not a joke." },
+    { title: "COOKING", text: "Feeding people is the other kind of exposure science." },
+    { title: "MUSIC · WRITING", text: "Music and creative writing, when the folds are done." },
     { title: "GAMES", text: "Valorant, enough to build a win-rate model about it." },
-    { title: "THE OTHER 997", text: "[the rest of the 1000 hobbies go here]", todo: true }
+    { title: "VOLUNTEERING", text: "NC Folk Festival event coordination · STEM career talks for the NC A&T Summer Youth Program · YMCA Greensboro programmes for older adults." }
   ],
 
   footer: {

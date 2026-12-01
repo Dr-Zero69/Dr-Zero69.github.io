@@ -24,13 +24,9 @@
     if (t === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", t);
     try { if (t === "auto") localStorage.removeItem("theme"); else localStorage.setItem("theme", t); } catch (e) {}
     el("theme-label").textContent = t.toUpperCase();
-    renderTelemetry();
   }
   el("theme-btn").addEventListener("click", function () {
     setTheme(order[(order.indexOf(theme()) + 1) % order.length]);
-  });
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () {
-    if (theme() === "auto") renderTelemetry();
   });
 
   /* ------------------------------------------------------------ hero */
@@ -69,7 +65,6 @@
     { id: "projects", title: "side projects", render: renderProjects },
     { id: "stack", title: "stack", render: renderStack },
     { id: "route", title: "the route", render: renderTimeline },
-    { id: "telemetry", title: "telemetry", render: function () { return '<div class="tele" id="tele"></div>'; } },
     { id: "hobbies", title: "hobbies", render: renderHobbies }
   ];
   var N = SECTIONS.length;
@@ -151,15 +146,6 @@
     }).join("") + "</div>";
   }
 
-  /* Telemetry SVGs are generated in the profile repo (assets/telemetry.py,
-     refreshed daily by a GitHub Action) and follow the active theme. */
-  function renderTelemetry() {
-    var box = el("tele"); if (!box) return;
-    var base = "https://raw.githubusercontent.com/" + m.github + "/" + m.github + "/main/assets/";
-    var src = base + (effective() === "dark" ? "dark/" : "") + "telemetry.svg";
-    box.innerHTML = '<img class="wide" src="' + src + '" alt="GitHub telemetry: statistics, languages, contribution activity" loading="lazy"/>';
-  }
-  renderTelemetry();
   el("theme-label").textContent = theme().toUpperCase();
 
   /* ------------------------------------------------------------ footer */

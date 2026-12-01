@@ -189,10 +189,6 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 0; }
 .tl-item.now .pt { width: 10px; height: 10px; background: var(--accent); left: 5px; }
 .tl-item .tx { font-size: 14px; }
 
-/* telemetry */
-.tele { display: grid; grid-template-columns: 1fr; gap: 16px; }
-.tele img { width: 100%; height: auto; display: block; }
-.tele .wide { grid-column: 1 / -1; }
 
 /* todo placeholders */
 .todo { position: relative; outline: 1px dashed var(--dim); outline-offset: 6px; }
@@ -225,7 +221,7 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 0; }
   .sec-head .idx { display: none; }
   .sec-head .num { font-size: 42px; }
   .fact, .row { grid-template-columns: 1fr; gap: 6px; }
-  .grid, .tele { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: 1fr; }
   .stack { grid-template-columns: 1fr; row-gap: 4px; }
   .stack::before { display: none; }
   .stack .k { margin-top: 10px; }
