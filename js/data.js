@@ -147,11 +147,12 @@ window.SITE = {
   ],
 
   hobbies: [
-    { title: "FITNESS", text: "Endurance training and the gym. The STATUS line in the footer is not a joke." },
-    { title: "COOKING", text: "Feeding people is the other kind of exposure science." },
-    { title: "MUSIC · WRITING", text: "Music and creative writing, when the folds are done." },
-    { title: "GAMES", text: "Valorant, enough to build a win-rate model about it." },
-    { title: "VOLUNTEERING", text: "NC Folk Festival event coordination · STEM career talks for the NC A&T Summer Youth Program · YMCA Greensboro programmes for older adults." }
+    { title: "FITNESS", text: "Gym most mornings and long runs when the weather allows. It keeps the rest of the week in order." },
+    { title: "COOKING", text: "I like trying my hand at different cuisines. My specials are chole bhature and pav bhaji, and friends have learned to show up hungry." },
+    { title: "MUSIC · WRITING", text: "Music on most of the day, and creative writing in the evenings when there is a quiet hour to spare." },
+    { title: "GAMES", text: "Rocket League for the quick sessions. Souls and roguelike games for the long ones: Bloodborne, Dead Cells and whatever is punishing me this month." },
+    { title: "VOLUNTEERING", text: "Event coordination at the NC Folk Festival and STEM career talks for the NC A&T Summer Youth Program." },
+    { title: "ADVENTURE", text: "Kayaking, hiking and motorcycling. Any excuse to be outside and a little further from the desk." }
   ],
 
   footer: {
