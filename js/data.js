@@ -23,6 +23,8 @@ window.SITE = {
       { label: "NHANES", href: "https://www.cdc.gov/nchs/nhanes/" },
       { label: "CDC", href: "https://www.cdc.gov/" },
       { label: "RESEARCHGATE", href: "https://www.researchgate.net/profile/Anurodh-Jha-2" },
+      { label: "GOOGLE SCHOLAR", href: "https://scholar.google.com/citations?user=ks33bDwAAAAJ" },
+      { label: "RESUME", href: "Anurodh_Jha_resume.pdf" },
       { label: "EMAIL", href: "mailto:anurodhjha01@gmail.com" }
     ]
   },
@@ -35,7 +37,8 @@ window.SITE = {
     facts: [
       { k: "FOCUS", v: "Exposure science · Mixture epidemiology · Spatial ML · Agentic AI · LLMs · RAG" },
       { k: "DATA", v: "Soil metals · Serum PFAS · Urinary biomonitoring · CDC PLACES · Census & TIGER" },
-      { k: "STATUS", v: "Prelims submitted · three papers published, November 2026 · open to collaboration", accent: true }
+      { k: "STATUS", v: "Prelims submitted · three papers published, November 2026 · open to collaboration", accent: true },
+      { k: "RESUME", v: "Anurodh_Jha_resume.pdf · PDF, updated November 2026", href: "Anurodh_Jha_resume.pdf" }
     ]
   },
 

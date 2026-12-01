@@ -141,6 +141,8 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 0; }
 .facts { margin-top: 22px; border-top: 1px solid var(--rule); padding-top: 18px; }
 .fact { display: grid; grid-template-columns: 116px 1fr; gap: 12px; padding: 7px 0; }
 .fact .k { font-size: 11px; letter-spacing: 2.5px; color: var(--muted); padding-top: 3px; }
+.fact a { color: var(--bone); border-bottom: 1px solid var(--rule); text-decoration: none; }
+.fact a:hover { color: var(--accent); border-color: var(--accent); }
 
 /* rows (education, experience) */
 .row {

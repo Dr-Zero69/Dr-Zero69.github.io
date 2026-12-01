@@ -38,7 +38,7 @@
   el("hero-aff").textContent = m.affiliation;
   el("hero-now").textContent = m.currently;
   el("badges").innerHTML = m.links.map(function (l) {
-    var ext = /^https?:/.test(l.href) ? ' target="_blank" rel="noopener"' : "";
+    var ext = /^https?:|\.pdf$/.test(l.href) ? ' target="_blank" rel="noopener"' : "";
     return '<a class="badge' + todo(l) + '" href="' + esc(l.href) + '"' + ext + '>' + esc(l.label) + "</a>";
   }).join("");
 
@@ -86,7 +86,8 @@
     var w = S.whoami;
     return '<div class="who">' + w.lines.map(function (l) { return '<p class="reveal">' + esc(l) + "</p>"; }).join("") +
       '<div class="facts">' + w.facts.map(function (f) {
-        return '<div class="fact reveal"><span class="k">' + esc(f.k) + " ▸</span><span" + (f.accent ? ' class="accent"' : "") + ">" + esc(f.v) + "</span></div>";
+        var v = f.href ? '<a href="' + esc(f.href) + '" target="_blank" rel="noopener">' + esc(f.v) + "</a>" : esc(f.v);
+        return '<div class="fact reveal"><span class="k">' + esc(f.k) + " ▸</span><span" + (f.accent ? ' class="accent"' : "") + ">" + v + "</span></div>";
       }).join("") + "</div></div>";
   }
   function renderEducation() {
